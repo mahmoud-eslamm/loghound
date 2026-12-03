@@ -1,0 +1,24 @@
+Dec  3 09:12:04 web01 sshd[2041]: Accepted publickey for mahmoud from 192.168.1.20 port 51844 ssh2: ED25519 SHA256:q3Zk...
+Dec  3 09:12:04 web01 sshd[2041]: pam_unix(sshd:session): session opened for user mahmoud by (uid=0)
+Dec  3 09:40:11 web01 sshd[2210]: Accepted password for deploy from 192.168.1.31 port 51902 ssh2
+Dec  3 10:02:55 web01 sshd[2402]: Failed password for invalid user admin from 203.0.113.45 port 44210 ssh2
+Dec  3 10:02:58 web01 sshd[2403]: Failed password for invalid user admin from 203.0.113.45 port 44214 ssh2
+Dec  3 10:03:01 web01 sshd[2404]: Invalid user oracle from 203.0.113.45 port 44218
+Dec  3 10:03:01 web01 sshd[2404]: Failed password for invalid user oracle from 203.0.113.45 port 44218 ssh2
+Dec  3 10:03:04 web01 sshd[2405]: Failed password for invalid user test from 203.0.113.45 port 44222 ssh2
+Dec  3 10:03:07 web01 sshd[2406]: Failed password for root from 203.0.113.45 port 44226 ssh2
+Dec  3 10:03:10 web01 sshd[2407]: Failed password for root from 203.0.113.45 port 44230 ssh2
+Dec  3 10:03:13 web01 sshd[2408]: Failed password for root from 203.0.113.45 port 44234 ssh2
+Dec  3 10:03:16 web01 sshd[2409]: Failed password for mahmoud from 203.0.113.45 port 44238 ssh2
+Dec  3 10:03:19 web01 sshd[2410]: Accepted password for mahmoud from 203.0.113.45 port 44242 ssh2
+Dec  3 10:03:19 web01 sshd[2410]: pam_unix(sshd:session): session opened for user mahmoud by (uid=0)
+Dec  3 11:15:02 web01 sshd[2601]: Failed password for invalid user ubuntu from 198.51.100.7 port 33110 ssh2
+Dec  3 11:15:05 web01 sshd[2602]: Failed password for invalid user pi from 198.51.100.7 port 33114 ssh2
+Dec  3 11:15:08 web01 sshd[2603]: Failed password for invalid user git from 198.51.100.7 port 33118 ssh2
+Dec  3 11:15:11 web01 sshd[2604]: Failed password for invalid user postgres from 198.51.100.7 port 33122 ssh2
+Dec  3 11:15:14 web01 sshd[2605]: Failed password for invalid user vps from 198.51.100.7 port 33126 ssh2
+Dec  3 11:15:17 web01 sshd[2606]: Failed password for invalid user ftp from 198.51.100.7 port 33130 ssh2
+Dec  3 13:44:20 web01 sshd[3101]: Accepted publickey for deploy from 192.168.1.31 port 52330 ssh2: RSA SHA256:9xPd...
+Dec  3 14:20:31 web01 sshd[3302]: Failed password for invalid user admin from 192.0.2.99 port 40122 ssh2
+Dec  3 14:22:10 web01 sshd[3310]: Connection closed by authenticating user root 192.0.2.99 port 40188 [preauth]
+Dec  3 16:05:45 web01 sshd[3701]: Accepted password for mahmoud from 192.168.1.20 port 53412 ssh2
