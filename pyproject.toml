@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loghound"
+version = "1.0.0"
+description = "Find brute-force attempts and suspicious logins in SSH auth logs."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["security", "ssh", "logs", "brute-force", "dfir"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+
+[project.scripts]
+loghound = "loghound:main"
+
+[tool.setuptools]
+py-modules = ["loghound"]
